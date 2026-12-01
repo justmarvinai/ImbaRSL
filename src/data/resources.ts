@@ -61,18 +61,13 @@ export const QUEUE: { id: string; path: Path }[] = [
   { id: 'demytha', path: 'feast' },
   { id: 'geomancer', path: 'feast' },
   { id: 'ninja', path: 'chickens' },
-  { id: 'seeker', path: 'craft' },
-  { id: 'tayrel', path: 'craft' },
-  { id: 'royal-guard', path: 'craft' },
-  { id: 'coldheart', path: 'craft' },
   { id: 'helicath', path: 'craft' },
-  { id: 'scyl-of-the-drakes', path: 'craft' },
+  { id: 'seeker', path: 'craft' },
   { id: 'visix-the-unbowed', path: 'craft' },
-  { id: 'corvis-the-corruptor', path: 'craft' },
-  { id: 'valeria', path: 'craft' },
   { id: 'loki-the-deceiver', path: 'craft' },
+  { id: 'valeria', path: 'craft' },
+  { id: 'ultimate-deathknight', path: 'craft' },
   { id: 'artak', path: 'craft' },
-  { id: 'seer', path: 'craft' },
 ]
 
 // HellHades counts about 20 runs of Brutal 12-3 to max a 3★ and 44 for a 4★ (three food slots per run).
@@ -89,9 +84,6 @@ export const TOME_PLAN = {
     { id: 'demytha', n: 15 },
     { id: 'geomancer', n: 15 },
     { id: 'seeker', n: 9 },
-    { id: 'tayrel', n: 12 },
-    { id: 'royal-guard', n: 12 },
-    { id: 'seer', n: 6 },
   ],
   legendary: [
     { id: 'gnut', n: 12 },

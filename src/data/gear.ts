@@ -42,7 +42,7 @@ export const PLACES: Place[] = [
   { name: "Spider's Den", team: 'spider', drops: 'Accessories (the only farmable source) and silver', when: 'Week 1: AoE through stages 1–14; about 225 Accuracy for stage 20.', src: ['hh-dungeons', 'hh-spider', 'ayu-spider'] },
   { name: "Fire Knight's Castle", team: 'fire-knight', drops: 'Savage, Regeneration, Stun, Immunity, Frenzy, Fury, Curing, Crit Damage, Shield', when: 'Week 1 to open, month 2+ to farm Savage and Regeneration.', src: ['plarium-gear', 'hh-fk'] },
   { name: "Ice Golem's Peak", team: 'ice-golem', drops: 'Reflex, Cursed, Provoke, Life, Defense, Resistance, Offense, Critical Rate, Retaliation', when: 'Week 1 to open; Reflex for supports later. Hard mode pays best per energy.', src: ['plarium-gear', 'hh-ig', 'hh-ig-hard'] },
-  { name: "Minotaur's Labyrinth", team: 'minotaur', drops: 'Mastery scrolls', when: 'Weeks 2–4, once masteries are unlocked on your core.', src: ['hh-dungeons'] },
+  { name: "Minotaur's Labyrinth", team: 'minotaur', drops: 'Mastery scrolls, and the place HellHades levels six-stars once brews run out', when: 'Weeks 2–4, once masteries are unlocked on your core.', src: ['hh-dungeons', 'hh-leveling'] },
   { name: 'Iron Twins Fortress', team: 'iron-twins', drops: 'Soul Coins, which buy the souls used to awaken champions', when: 'Months 3–6: a few keys a day.', src: ['hh-dungeons'] },
   { name: "Sand Devil's Necropolis", team: 'sand-devil', drops: 'Ascension Oil, which unlocks artifact bonus stats', when: 'Months 3–6.', src: ['hh-dungeons'] },
   { name: "Phantom Shogun's Grove", team: 'shogun', drops: 'Ointment, which unlocks accessory bonus stats', when: 'Months 3–6.', src: ['hh-dungeons'] },

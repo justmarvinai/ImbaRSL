@@ -7,8 +7,8 @@ export interface Source {
 }
 
 export const SOURCES: Record<string, Source> = {
-  'hh-6star': { site: 'HellHades', label: 'Who should you 6-star next', url: 'https://hellhades.com/who-should-you-6-star-next-in-raid-shadow-legends/', date: '9 Nov 2026', used: 'Rank-6 priorities, core-of-6-stars rule, epics vs legendaries, food timing' },
-  'hh-zero': { site: 'HellHades', label: 'Project Zero: 75 days of F2P progress', url: 'https://hellhades.com/project-zero-75-days-of-progress-on-my-f2p-account/', date: '4 Nov 2026', used: '2026 F2P pacing, Grim Forest unlock at 55, dungeon/Hydra/Chimera expectations' },
+  'hh-6star': { site: 'HellHades', label: 'Who should you 6-star next', url: 'https://hellhades.com/who-should-you-6-star-next-in-raid-shadow-legends/', date: '9 Nov 2026', used: 'Campaign farmer first, Demon Lord as a major priority, core of 8–10 six-stars then specialists, no role stacking, epics vs legendaries, food timing' },
+  'hh-zero': { site: 'HellHades', label: 'Project Zero: 75 days of F2P progress', url: 'https://hellhades.com/project-zero-75-days-of-progress-on-my-f2p-account/', date: '4 Nov 2026', used: '2026 F2P pacing, Grim Forest unlock at 55, Hydra slowed by missing Provoke and AoE Block Buffs' },
   'hh-newplayer': { site: 'HellHades', label: 'Introduction to RAID (new player guide)', url: 'https://hellhades.com/raid/new-player-guide/', used: 'Unlock levels (Doom Tower 40, Hydra 45, Cursed City 52), starting ranks, gem/shard/silver rules' },
   'hh-arbiter': { site: 'HellHades', label: 'Arbiter missions: watch out for these', url: 'https://hellhades.com/arbiter-missions-watch-out-for-these-missions/', used: 'Non-retroactive mission traps and planning' },
   'hh-hydra-start': { site: 'HellHades', label: 'Getting started with Hydra', url: 'https://hellhades.com/getting-started-with-hydra-clan-boss-in-raid-shadow-legends/', used: 'Hydra heads, counters, Normal speed/ACC/RES numbers' },
@@ -29,7 +29,7 @@ export const SOURCES: Record<string, Source> = {
   'plarium-gear': { site: 'Plarium', label: 'Basic guide: gear overview', url: 'https://plariumplay-support.plarium.com/hc/en-us/articles/8020641151516-Basic-Guide-Gear-Overview', used: 'Where every artifact and accessory set drops' },
   'hh-gear-new': { site: 'HellHades', label: 'The best gear for new players', url: 'https://hellhades.com/?p=21076', used: 'Speed and Lifesteal first; campaign stages 6/8; Dragon from stage 13' },
   'hh-dungeons': { site: 'HellHades', label: 'Dungeon guides index', url: 'https://hellhades.com/raid/dungeon-guides/', used: 'What Iron Twins, Sand Devil and Phantom Shogun are for' },
-  'hh-leveling': { site: 'HellHades', label: 'Where to level your champions', url: 'https://hellhades.com/where-is-the-best-place-to-level-your-champions-in-raid-shadow-legends/', used: 'Brews vs 12-3 runs per rank' },
+  'hh-leveling': { site: 'HellHades', label: 'Where to level your champions', url: 'https://hellhades.com/where-is-the-best-place-to-level-your-champions-in-raid-shadow-legends/', used: 'Brutal 12-3 as the leveling stage, runs per rank, six-stars leveled in Minotaur rather than the campaign' },
   'hh-awaken': { site: 'HellHades', label: 'Who to six-star soul first', url: 'https://hellhades.com/who-to-six-star-soul-first-in-raid-shadow-legends/', date: '23 Apr 2025', used: 'F2P awakening pace' },
   'hh-1190': { site: 'HellHades', label: 'RAID update 11.90 preview', url: 'https://hellhades.com/raid-update-11-90-unempowerment-wishlist-boost-ai-changes', date: '3 Nov 2026', used: 'Patch 11.90 features' },
   'hh-champions': { site: 'HellHades', label: 'Champion guides (per champion)', url: 'https://hellhades.com/raid/champions/', used: 'Book value, book priority, PvE stats and sets for priority champions' },
@@ -42,7 +42,7 @@ export const SOURCES: Record<string, Source> = {
   'dwj-beginner': { site: 'DeadwoodJedi', label: 'Ultimate beginner Clan Boss guide', url: 'https://deadwoodjedi.com/raids-ultimate-beginner-clan-boss-guide/', used: 'Boss mechanics, stat targets by difficulty, keys every 6 hours' },
   'ayu-champs': { site: 'Ayumilove', label: 'Champion guides (per champion)', url: 'https://ayumilove.net/raid-shadow-legends-list-of-champions-by-ranking/', used: 'All 117 champions: 33 area ratings, rank, kit, sets, stats, masteries, blessings' },
   'ayu-leveling': { site: 'Ayumilove', label: 'Champion leveling guide', url: 'https://ayumilove.net/raid-shadow-legends-champion-leveling-guide/', used: 'XP needed per rank' },
-  'ayu-campaign': { site: 'Ayumilove', label: 'Campaign XP and energy guide', url: 'https://ayumilove.net/?p=42557', used: 'Campaign energy per difficulty' },
+  'ayu-campaign': { site: 'Ayumilove', label: 'Campaign XP and energy guide', url: 'https://ayumilove.net/?p=42557', used: 'Energy per difficulty (Nightmare 16), Brutal 12-3 recommended over Nightmare' },
   'ayu-spider': { site: 'Ayumilove', label: "Spider's Den guide", url: 'https://ayumilove.net/raid-shadow-legends-champion-ranking-in-spiders-den/', used: 'Early Spider strategy with AoE' },
   'plarium-tavern': { site: 'Plarium', label: 'Basic guide: the Tavern', url: 'https://forum.plarium.com/raid-shadow-legends/673_guides-and-tutorials/594608_basic-guide-the-tavern', used: 'Feasts (instant Rank 6) and XP Barrels (instant max level)' },
   'plarium-brew': { site: 'Plarium', label: 'Patch notes 0.10 (XP Brews)', url: 'https://plarium.com/forum/en/raid-shadow-legends/release-notes/108843_update-0-10-patch-notes/', used: '18,500 XP per matching-affinity brew' },

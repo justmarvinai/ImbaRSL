@@ -40,8 +40,8 @@ export function Farming() {
             </div>
             <ol className="priority">
               <li>
-                <b>Brutal 12-3 with Big ’Un</b> whenever the build queue on the Resources page needs food or XP. Three food
-                slots per run, 8 energy each.
+                <b>Brutal 12-3 with Big ’Un</b> whenever the build queue on the Resources page needs food leveled. Three
+                food slots per run, 8 energy each. Not Nightmare: 16 energy a run, much tougher waves, slower runs.
               </li>
               <li>
                 <b>Dragon’s Lair to stage 13</b>, the first stage with 6★ gear, then farm Speed sets.

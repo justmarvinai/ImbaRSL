@@ -53,7 +53,7 @@ const FIELDS: { title: string; items: { k: NumKey | `brews.${Affinity}`; label: 
 const STATUS: Record<Status, string> = {
   done: 'Done',
   ready: 'Covered',
-  'short-brews': 'Food covered, level on 12-3',
+  'short-brews': 'Food covered, level in Minotaur',
   'short-food': 'Waiting for food',
   'short-both': 'Waiting for food',
 }
@@ -152,7 +152,7 @@ export function Resources() {
                 {brewShort.length > 0 && (
                   <>
                     {listNames(brewShort.map((r) => r.id))} {brewShort.length > 1 ? 'have' : 'has'} the food but not all the
-                    brews, so finish leveling in Big ’Un’s spare 12-3 slots.{' '}
+                    brews, so finish leveling in Minotaur’s Labyrinth.{' '}
                   </>
                 )}
                 {firstWaiting && (
@@ -193,8 +193,8 @@ export function Resources() {
           <div className="sec-head">
             <h2>The build queue</h2>
             <p>
-              The core seven, then the "next" tier in build order. Brews are counted from level 1 of the rank you recorded;
-              food is the rank-up cost from there to Rank 6.
+              The core seven, the "next" tier and the first specialist (Artak), in build order. Brews are counted from level 1
+              of the rank you recorded; food is the rank-up cost from there to Rank 6.
             </p>
           </div>
           <div className="scroll table-wrap">
@@ -239,7 +239,8 @@ export function Resources() {
           <p className="muted small">
             Brew counts use 18,500 XP per matching brew (Plarium) and Ayumilove’s XP per rank: 25 brews for a 4★ to 40, 53
             for a 5★ to 50 and 109 for a 6★ to 60. A Feast only works at max level for the current rank. When a row runs out
-            of brews, level it in Big ’Un’s spare 12-3 slots instead.
+            of brews, HellHades levels six-stars in Minotaur’s Labyrinth rather than the campaign: they collect mastery
+            scrolls on the way.
           </p>
           <p className="team-src">
             <Src ids={['plarium-brew', 'ayu-leveling', 'plarium-tavern', 'hh-leveling']} />
@@ -279,7 +280,7 @@ export function Resources() {
               })}
             </ul>
             <p className="muted small">
-              Filled: brews the queue uses. Light: spare brews. Hatched: the shortfall to level on 12-3. Spare Force brews are
+              Filled: brews the queue uses. Light: spare brews. Hatched: the shortfall to level in Minotaur’s Labyrinth. Spare Force brews are
               best kept for Force champions you build later.
             </p>
           </div>

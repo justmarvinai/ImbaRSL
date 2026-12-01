@@ -123,12 +123,12 @@ export const TEAM_GROUPS: TeamGroup[] = [
           { id: 'loki-the-deceiver', role: 'Second Block Buffs', why: 'AoE Block Buffs on A2 and team heals under Perfect Veil. HellHades: a second Block Buffs source matters because heads respawn more often after the rebalance.' },
           { id: 'visix-the-unbowed', role: 'Provoke and protection', why: 'AoE Provoke for the Head of Decay, Decrease SPD and Ally Protection. She is the first pick in HellHades’ quick-battle example team.' },
           { id: 'geomancer', role: 'HP Burn, Weaken, Decrease ACC', why: 'In HellHades’ example team. His reflect helps against Poison Cloud; HP Burn is strong on lower difficulties.' },
-          { id: 'royal-guard', role: 'Damage and Decrease DEF', why: 'Enemy MAX HP AoE plus Decrease DEF and SPD; in HellHades’ example team and epic list.' },
+          { id: 'ninja', role: 'Damage and Decrease DEF', why: 'Ayumilove Hydra 5. Decrease DEF on A1 and instant HP Burn activation on bosses. He takes the damage slot Royal Guard fills in HellHades’ example team because he is already built.' },
           { id: 'gnut', role: 'Decrease ATK, Weaken, damage', why: 'Ayumilove Hydra 5; AoE Decrease ATK and Weaken for the Head of Wrath.' },
         ],
         alternates: [
+          { id: 'royal-guard', note: 'HellHades’ example-team damage dealer: Enemy MAX HP AoE plus Decrease DEF and SPD. Build later; Ninja covers the job.' },
           { id: 'seeker', note: 'HellHades epic pick: A1 Provoke chance for Decay, team Turn Meter and Increase ATK.' },
-          { id: 'ninja', note: 'More boss damage (Hydra 5). Swap for Royal Guard or Gnut.' },
           { id: 'scyl-of-the-drakes', note: 'Healing every turn and a revive with Ally Protection.' },
           { id: 'ultimate-deathknight', note: 'Hydra 5: Provoke, team shield and Continuous Heal, AoE Decrease ATK.' },
           { id: 'deliana', note: 'Backup AoE Block Buffs.' },
@@ -182,7 +182,7 @@ export const TEAM_GROUPS: TeamGroup[] = [
   {
     id: 'dungeons',
     name: 'Dungeons',
-    intro: 'Each dungeon has a team you can run this week from your core, and the target team it grows into. Farm a dungeon when an event or tournament makes it worth the energy.',
+    intro: 'Spider, Dragon, Fire Knight, Ice Golem and Minotaur run on your core seven; swap in the listed upgrades as they reach Rank 6. The month-3+ dungeons name the specialists to build when you get there. Farm a dungeon when an event or tournament makes it worth the energy.',
     teams: [
       {
         id: 'spider',
@@ -190,16 +190,17 @@ export const TEAM_GROUPS: TeamGroup[] = [
         goal: 'Accessories and silver. Stage 20 needs about 225 Accuracy (HellHades).',
         slots: [
           { id: 'hierophant-lazarius', role: 'Lead and support', lead: true, why: 'Spider 5. Speed aura, Block Debuffs against spiderling poisons, revive.' },
-          { id: 'artak', role: 'AoE HP Burn', why: 'HellHades HP Burn pick: places and instantly activates burns across up to 11 enemies.' },
           { id: 'geomancer', role: 'HP Burn and Turn Meter', why: 'HellHades: A3 drains Turn Meter while placing HP Burn and Weaken.' },
-          { id: 'coldheart', role: 'Boss control and damage', why: 'HellHades: full Turn Meter drain plus Enemy MAX HP damage.' },
+          { id: 'big-un', role: 'Waves and Turn Meter control', why: 'Spider 5. His AoE kills spiderlings before they act (Ayumilove’s early strategy), and his A3 lowers Turn Meter and Speed.' },
+          { id: 'maneater', role: 'Boss Turn Meter and safety', why: 'Spider 5. His A2 empties the boss’s Turn Meter into his own; his A3 gives Unkillable and Block Debuffs.' },
           { id: 'demytha', role: 'Sustain', why: 'Spider 5: shields, heals and Block Damage.' },
         ],
         alternates: [
-          { id: 'big-un', note: 'Stages 1–14: AoE nukes kill spiderlings before they act (Ayumilove’s early strategy). Big ’Un is Spider 5.' },
-          { id: 'mordecai', note: 'HellHades: AoE HP Burn that ignores affinity, plus team ATK and Turn Meter.' },
-          { id: 'maneater', note: 'Spider 5: Unkillable and Block Debuffs.' },
+          { id: 'artak', note: 'Your first upgrade here: HellHades’ HP Burn pick (places and instantly activates burns on up to 11 enemies), and Ayumilove 5 for Spider and Spider hard.' },
+          { id: 'coldheart', note: 'HellHades pick: full Turn Meter drain plus Enemy MAX HP damage.' },
+          { id: 'helicath', note: 'Spider 5: Weaken, shields and Block Damage.' },
           { id: 'visix-the-unbowed', note: 'Spider 5: Turn Meter control and AoE Provoke.' },
+          { id: 'mordecai', note: 'HellHades: AoE HP Burn that ignores affinity, plus team ATK and Turn Meter.' },
         ],
         notes: [
           'Keep the boss from taking turns: she eats spiderlings to heal and gain ATK.',
@@ -300,12 +301,12 @@ export const TEAM_GROUPS: TeamGroup[] = [
         slots: [
           { id: 'ninja', role: 'Damage', why: 'Iron Twins 5.' },
           { id: 'geomancer', role: 'HP Burn and reflect', why: 'Iron Twins 5; HellHades lists him for Iron Twins.' },
-          { id: 'coldheart', role: 'Enemy MAX HP', why: 'HellHades lists her for Iron Twins.' },
+          { id: 'helicath', role: 'Weaken and shields', why: 'Iron Twins 5.' },
           { id: 'demytha', role: 'Sustain', why: 'Iron Twins 5.' },
           { id: 'maneater', role: 'Unkillable', why: 'Iron Twins 5.' },
         ],
         alternates: [
-          { id: 'helicath', note: 'Iron Twins 5.' },
+          { id: 'coldheart', note: 'HellHades lists her for Iron Twins: Enemy MAX HP damage. Build her if this dungeon becomes your wall.' },
           { id: 'lord-champfort', note: 'Iron Twins 5.' },
           { id: 'aox-the-rememberer', note: 'Iron Twins 5.' },
         ],
@@ -371,12 +372,12 @@ export const TEAM_GROUPS: TeamGroup[] = [
         goal: 'Make attackers pay: Speed lead, crowd control and a tank.',
         slots: [
           { id: 'hierophant-lazarius', role: 'Speed lead', lead: true, why: 'Arena defense 5. Perfect Veil every turn, revive and Block Buffs.' },
-          { id: 'dorothy-gale', role: 'Control', why: 'Arena defense 5. If she dies, allies counter her killer, and a revive fires her AoE Stun.' },
+          { id: 'visix-the-unbowed', role: 'Provoke and Turn Meter control', why: 'Arena defense 5. AoE Provoke, Turn Meter steal and Ally Protection, and she is in your build queue.' },
           { id: 'big-un', role: 'Control and damage', why: 'Arena defense 5: AoE Stun and Decrease DEF.' },
           { id: 'ultimate-deathknight', role: 'Tank', why: 'Arena defense 5. HellHades: soaks hits and wastes enemy turns to protect carries.' },
         ],
         alternates: [
-          { id: 'visix-the-unbowed', note: 'Arena defense 5.' },
+          { id: 'dorothy-gale', note: 'Arena defense 5 (HellHades 9/10). If she dies, allies counter her killer, and a revive fires her AoE Stun.' },
           { id: 'scyl-of-the-drakes', note: 'Go-second style: heals, stuns, revive (HellHades names Scyl for go-second teams).' },
           { id: 'ghrush-the-mangler', note: 'Go-second style: DEF-based damage (HellHades names Ghrush).' },
         ],
